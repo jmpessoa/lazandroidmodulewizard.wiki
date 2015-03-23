@@ -1,4 +1,4 @@
-# How to make Adnroid SDK work on 64-bit Debian
+# How to make Android SDK work on 64-bit Debian
 
 It is required in the current Debian versions (7.x):
 
