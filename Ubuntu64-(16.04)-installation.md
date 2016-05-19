@@ -6,7 +6,7 @@
     svn export http://svn.freepascal.org/svn/lazarus/tags/lazarus_1_6 ~/lazarus_1_6
 
 * Java SDK: 
-`sudo apt install openjdk8-8-jdk`
+`sudo apt install openjdk-8-jdk`
 
 * Android SDK: 
 http://developer.android.com/sdk
